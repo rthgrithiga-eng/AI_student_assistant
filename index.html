@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AI Student Assistant — your focused space for better study habits.">
+  <meta name="theme-color" content="#f7f8fc">
+  <title>Sign in | AI Student Assistant</title>
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages.css">
+  <link rel="stylesheet" href="./css/themes.css">
+</head>
+<body>
+  <div id="auth-screen" class="auth-screen">
+  <section class="auth-showcase" aria-label="AI Student Assistant">
+    <a class="auth-brand" href="#" aria-label="AI Student Assistant home">
+      <span class="brand-mark">A</span>
+      <span class="auth-brand-name"><strong>AI Student</strong><span>Assistant</span></span>
+    </a>
+    <div class="auth-showcase-copy">
+      <span class="auth-eyebrow"><span></span> YOUR STUDY SPACE</span>
+      <h1>Make space for<br>your <em>next big idea.</em></h1>
+      <p>Bring your notes, plans, and progress together. A calmer way to make every study session count.</p>
+      <div class="study-preview" aria-hidden="true">
+        <div class="preview-topline"><span class="preview-mark">✳</span><span>YOUR WEEK AT A GLANCE</span><span class="preview-dots">•••</span></div>
+        <div class="preview-title">A little progress, every day.</div>
+        <div class="preview-progress"><span></span></div>
+        <div class="preview-bottom"><span>Weekly study goal</span><strong>4 of 5 sessions</strong></div>
+        <div class="preview-days"><span class="done">M</span><span class="done">T</span><span class="done">W</span><span class="today">T</span><span>F</span><span>S</span><span>S</span></div>
+      </div>
+      </div>
+    <div class="auth-showcase-footer"><span><span class="auth-status-dot"></span> A fresh start, whenever you need one.</span><span>Made for curious minds</span></div>
+  </section>
+  <main class="auth-panel">
+    <div class="auth-panel-inner">
+      <a class="auth-brand auth-mobile-brand" href="#" aria-label="AI Student Assistant home">
+        <span class="brand-mark">A</span>
+        <span class="auth-brand-name"><strong>AI Student</strong><span>Assistant</span></span>
+      </a>
+      <div id="auth-form-container"></div>
+      <p class="auth-note"><span aria-hidden="true">▣</span> Demo mode <span class="auth-note-divider">·</span> Your data stays in this browser.</p>
+    </div>
+    <div class="auth-panel-footer">AI Student Assistant <span>Built for better learning</span></div>
+  </main>
+  </div>
+
+  <div id="app" class="app-shell" hidden>
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#" data-route="dashboard" aria-label="Go to dashboard">
+        <span class="brand-mark">A</span>
+        <div><strong>AI Student</strong><span>Assistant</span></div>
+      </a>
+      <nav class="nav-list">
+        <button class="nav-item" data-route="dashboard"><span class="nav-icon">⌂</span><span>Dashboard</span></button>
+        <button class="nav-item" data-route="notes"><span class="nav-icon">▤</span><span>Study Notes</span></button>
+        <button class="nav-item" data-route="quiz"><span class="nav-icon">◈</span><span>Quiz Generator</span></button>
+        <button class="nav-item" data-route="planner"><span class="nav-icon">□</span><span>Study Planner</span></button>
+        <button class="nav-item" data-route="tasks"><span class="nav-icon">✓</span><span>To-do List</span></button>
+        <button class="nav-item" data-route="profile"><span class="nav-icon">○</span><span>Profile</span></button>
+      </nav>
+      <div class="sidebar-footer">
+        <button class="nav-item" id="theme-toggle"><span class="nav-icon">◐</span><span>Theme</span></button>
+        <button class="nav-item" id="logout-button"><span class="nav-icon">↪</span><span>Logout</span></button>
+      </div>
+    </aside>
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <main class="main-shell">
+      <header class="topbar">
+        <button class="icon-button menu-button" id="menu-button" aria-label="Open navigation">☰</button>
+        <h1 id="page-title">Dashboard</h1>
+        <div class="topbar-actions">
+          <button class="icon-button" id="top-theme-toggle" aria-label="Toggle theme">◐</button>
+          <button class="avatar" id="profile-shortcut" data-route="profile" aria-label="Open profile">S</button>
+        </div>
+      </header>
+      <section id="view-root" class="view-root" tabindex="-1"></section>
+    </main>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

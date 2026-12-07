@@ -1,0 +1,9 @@
+[data-theme="dark"] {
+  --color-bg: #151727;
+  --color-surface: #202338;
+  --color-surface-soft: #292743;
+  --color-text: #f3f2ff;
+  --color-text-muted: #b3b4ca;
+  --color-border: #373a54;
+  --shadow-card: 0 8px 28px rgba(0, 0, 0, 0.22);
+}
